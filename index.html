@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cô Giáo AI - Gemini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-container">
+    <div class="chat-header">✨ Trợ Giảng Tiếng Anh AI</div>
+    
+    <div class="chat-box" id="chat-box">
+        <div class="message msg-ai">Chào bạn! Mình là trợ giảng tiếng Anh AI. Hãy gõ một câu hoặc bấm nút Micro để luyện nói với mình nhé!</div>
+    </div>
+    
+    <div class="loading" id="loading-text">AI đang suy nghĩ...</div>
+
+    <div class="input-area">
+        <input type="text" id="input-text" placeholder="Gõ câu tiếng Anh của bạn vào đây..." autocomplete="off">
+        <button id="btn-send" title="Gửi tin nhắn chữ">➤</button>
+        <button id="btn-mic" title="Bấm để thu âm">🎙️</button>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

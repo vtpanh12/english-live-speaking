@@ -1,3 +1,13 @@
+# Bỏ qua thư mục môi trường ảo (vì nó rất nặng)
 env/
-__pycache__/
+venv/
+
+# BỎ QUA KÉT SẮT BẢO MẬT (QUAN TRỌNG!)
 .env
+
+# Bỏ qua file Database của SQLite (không ai đẩy db lên git cả)
+tu_hoc_tieng_anh.db
+*.db
+
+# Bỏ qua thư mục cache của Python
+__pycache__/
